@@ -2,7 +2,7 @@
 * New board added FF1705 in the correspondnig branch.
 * Board ID 8080
 
-### Running tests unsuccessful due to comile error of some other target:
+### Running tests unsuccessful due to compile error of some other target:
 `
 Microsoft Windows [Version 10.0.14393]
 (c) 2016 Microsoft Corporation. All rights reserved.
